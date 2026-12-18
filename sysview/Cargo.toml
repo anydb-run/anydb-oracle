@@ -1,0 +1,25 @@
+[package]
+name = "anydb_oracle_sysview"
+description = "Oracle ALL_, DBA_ and USER_ virtual system catalog classification"
+keywords = ["oracle", "catalog", "data-dictionary", "virtual-table"]
+categories = ["database"]
+version = "0.1.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_catalog.workspace = true
+anydb_exec.workspace = true
+anydb_plan.workspace = true
+anydb_org.workspace = true
+anydb_oracle_err.workspace = true
+anydb_sql_dialect.workspace = true
+anydb_usage.workspace = true
+thiserror.workspace = true

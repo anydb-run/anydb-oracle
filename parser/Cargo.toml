@@ -1,0 +1,21 @@
+[package]
+name = "anydb_oracle_parser"
+description = "Oracle SQL front end over the shared dialect and IR"
+keywords = ["oracle", "sql-parser", "lexer", "ast"]
+categories = ["database", "parser-implementations"]
+version = "0.1.2"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_oracle_err.workspace = true
+anydb_sql_dialect.workspace = true
+anydb_sql_ir.workspace = true
+thiserror.workspace = true

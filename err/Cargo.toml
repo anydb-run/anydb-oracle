@@ -1,0 +1,19 @@
+[package]
+name = "anydb_oracle_err"
+description = "Oracle (IvorySQL semantics + TNS Thin) ORA- diagnostics"
+keywords = ["oracle", "diagnostics", "ora", "sqlstate"]
+categories = ["database"]
+version = "0.1.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_sql_dialect.workspace = true
+thiserror.workspace = true

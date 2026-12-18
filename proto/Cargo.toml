@@ -1,0 +1,20 @@
+[package]
+name = "anydb_oracle_proto"
+description = "Oracle TNS Thin packet framing primitives"
+keywords = ["oracle", "tns", "wire-protocol", "packet"]
+categories = ["database", "network-programming"]
+version = "0.1.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_oracle_err.workspace = true
+thiserror.workspace = true
+zerocopy.workspace = true

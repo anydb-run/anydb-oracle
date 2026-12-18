@@ -1,0 +1,31 @@
+[package]
+name = "anydb_oracle_repl"
+description = "Oracle SCN logical replication over TiKV CDC"
+keywords = ["oracle", "replication", "scn", "cdc"]
+categories = ["database", "network-programming"]
+version = "0.1.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_catalog.workspace = true
+anydb_cdc.workspace = true
+anydb_engine_spi.workspace = true
+anydb_kv.workspace = true
+anydb_net.workspace = true
+anydb_oracle_err.workspace = true
+anydb_oracle_proto.workspace = true
+anydb_store.workspace = true
+hio_sync.workspace = true
+thiserror.workspace = true
+
+[dev-dependencies]
+anydb_kv_mock.workspace = true
+hio = { workspace = true, features = ["mock"] }

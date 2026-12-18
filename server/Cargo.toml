@@ -1,0 +1,32 @@
+[package]
+name = "anydb_oracle_server"
+description = "Per-core Oracle TNS session, authentication and static module registration"
+keywords = ["oracle", "server", "tns", "thread-per-core"]
+categories = ["database", "network-programming"]
+version = "0.1.1"
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+repository.workspace = true
+homepage.workspace = true
+
+[lints]
+workspace = true
+
+[dependencies]
+anydb_base.workspace = true
+anydb_engine_spi = { workspace = true, features = ["server"] }
+anydb_net.workspace = true
+anydb_oracle_err.workspace = true
+anydb_oracle_parser.workspace = true
+anydb_oracle_plsql.workspace = true
+anydb_oracle_proto.workspace = true
+anydb_oracle_repl.workspace = true
+anydb_oracle_sysview.workspace = true
+anydb_pg_proto.workspace = true
+anydb_sql_dialect.workspace = true
+anydb_org.workspace = true
+anydb_usage.workspace = true
+hio = { workspace = true, features = ["tcp"] }
+hio_sync.workspace = true
+thiserror.workspace = true
